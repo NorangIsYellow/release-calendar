@@ -8,154 +8,8 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:netflix-movie-1860352-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 Jagun Jagun 2 (War of Warriors) (넷플릭스)
-DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1860
- 352?language=ko-KR
-URL:https://www.themoviedb.org/movie/1860352?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:netflix-movie-1567937-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 공창 V (넷플릭스)
-DESCRIPTION:원제: 空枪\n넷플릭스 · 영화\n\n힘을 합쳐 거액
- 을 훔치는 데 성공한 가난한 농부와 승무원. 두 사람은 
- 이어 홍콩에서 가장 부유한 사업가를 무너뜨릴 대담한 
- 계획을 세운다.\n\nhttps://www.themoviedb.org/movie/1567937?language=
- ko-KR
-URL:https://www.themoviedb.org/movie/1567937?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:netflix-movie-1824685-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 누가 은행가의 미망인을 죽였는가? (넷플릭스)
-DESCRIPTION:원제: ¿Quién mató a la viuda del banquero?\n넷플릭스 
- · 영화\n\n막대한 재산을 지닌 스페인 가문에서 발생한 
- 살인 사건. 이 사건으로 완벽해 보였던 가문의 이미지가
-  산산조각 나고\, 내부의 경쟁과 반목이 드러난다. 그 내
- 막을 파헤치는 다큐멘터리.\n\nhttps://www.themoviedb.org/movie/1
- 824685?language=ko-KR
-URL:https://www.themoviedb.org/movie/1824685?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:netflix-movie-1379537-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 더 갤러리스트 (넷플릭스)
-DESCRIPTION:원제: The Gallerist\n넷플릭스 · 영화\n\n아트 바젤 
- 마이애미 비치의 화려함 속에서 이혼의 상처와 재정난
- 을 안고 버티는 신진 갤러리스트 폴리나 폴린스키는 데
- 뷔 전시를 앞두고 마지막 기회를 맞는다. 조수의 조언에
-  마지못해 아트 인플루언서 댈턴 하드베리에게 신진 작
- 가 스텔라 버지스의 솔로 쇼를 먼저 보여 주기로 하지만
- \, 예상치 못한 사건으로 우연히 생겨 버린 시신이 그녀
- 의 계획을 뒤흔든다. 폴리나는 그 시신을 전시의 중심 
- 작품으로 둔갑시키기로 결심하고\, 살아남기 위한 즉흥
- 적인 선택은 곧 기만과 욕망이 얽힌 정교한 게임으로 번
- 진다. 전시 개막 시간은 점점 다가오고 인플루언서와 경
- 찰이 하나둘 모여드는데\, 이 거짓말은 끝까지 감춰질 
- 수 있을까?  "완벽한 전시를 위해서라면\, 무엇이든 작품
- 이 된다"\n\nhttps://www.themoviedb.org/movie/1379537?language=ko-KR
-URL:https://www.themoviedb.org/movie/1379537?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:netflix-movie-1732479-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 미국 수정헌법 제14조 (넷플릭스)
-DESCRIPTION:원제: 14TH\n넷플릭스 · 영화\n\n아카데미상 후보
- 에 오른 감독 에이바 듀버네이의 다큐멘터리. 미국 수정
- 헌법 제14조의 원칙을 고찰하며 이런 질문을 던진다. 누
- 가 이 나라의 구성원으로 인정받을 수 있는가?\n\nhttps://w
- ww.themoviedb.org/movie/1732479?language=ko-KR
-URL:https://www.themoviedb.org/movie/1732479?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:netflix-movie-1402181-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 씬 (넷플릭스)
-DESCRIPTION:원제: சீன்\n넷플릭스 · 영화\n\n한 유능한 
- 형사가 경찰 일을 떠나려 한다. 하지만 과거에 담당했던
-  연쇄 살인 사건이 수면 위로 떠오르자 이를 외면하지 
- 못하고\, 괴짜들로 구성된 팀의 도움을 받아 수사를 개
- 시한다.\n\nhttps://www.themoviedb.org/movie/1402181?language=ko-KR
-URL:https://www.themoviedb.org/movie/1402181?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:netflix-movie-913-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 토마스 크라운 어페어 (넷플릭스)
-DESCRIPTION:원제: The Thomas Crown Affair\n넷플릭스 · 영화\n\n무
- 엇이든 살 수 있는 부호 토마스 크라운은 돈으로는 얻을
-  수 없는 긴장과 위험을 갈망한다. 뉴욕의 미술관에서 
- 대담한 절도 사건이 벌어지고 값비싼 그림이 사라지자\,
-  경찰과 함께 보험 조사관 캐서린 배닝이 수사에 나선다
- . 누구도 의심하지 않는 크라운에게 시선을 고정한 캐서
- 린은 범행의 동기가 재산이 아니라 쾌감일 수 있다고 판
- 단한다. 크라운은 자신을 의심하는 그녀의 접근을 피하
- 지 않고\, 오히려 식사와 여행에 초대하며 추적 자체를 
- 즐기는 듯 행동한다. 서로의 허점을 살피던 두 사람은 
- 지적인 도발과 강렬한 매력에 이끌리지만\, 가까워질수
- 록 진심과 계산을 구별하기가 어려워진다. 그림을 되찾
- 아야 하는 여자와 모든 위험을 통제해 온 남자의 승부에
-  사랑이라는 예측 불가능한 변수가 끼어든다.\n\nhttps://ww
- w.themoviedb.org/movie/913?language=ko-KR
-URL:https://www.themoviedb.org/movie/913?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:netflix-movie-628878-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟥 파나마 (넷플릭스)
-DESCRIPTION:원제: Panama\n넷플릭스 · 영화\n\n아내를 잃고 술
- 로 하루를 버티던 전직 해병 제임스 베커에게 옛 동료 
- 스타크가 비밀 임무를 제안한다. 1989년 미국 정보기관이
-  니카라과 반군을 지원하기 위해 소련제 헬리콥터를 확
- 보하려 하지만\, 이를 내놓은 상대는 미국이 몰아내려는
-  파나마의 독재자 노리에가다. 베커는 거래를 성사시키
- 기 위해 카지노 고문으로 신분을 감추고 현지에 들어가\
- , 군부에 줄이 닿는 중개인 엔리케를 만난다. 선금까지 
- 건넨 거래를 서두르려는 베커에게\, 엔리케는 헬리콥터 
- 대신 카지노 고문이라는 새 일에나 익숙해지라는 말만 
- 되풀이한다. 미군이 들어오기 전에 거래를 끝내야 하지
- 만\, 베커가 손을 잡은 이 중개인이 어느 쪽을 위해 시간
- 을 버는 것인지는 알 길이 없다.\n\nhttps://www.themoviedb.org/m
- ovie/628878?language=ko-KR
-URL:https://www.themoviedb.org/movie/628878?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netflix-movie-1788143-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:🟥 MILESixTONES（スタジアムツアー） (넷플릭스)
@@ -167,7 +21,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1601652-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:🟥 내가 바로 최고의 스피치라이터 (넷플릭스)
@@ -183,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1733518-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟥 ഭൗമ (넷플릭스)
@@ -195,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-649609-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟥 렌필드 (넷플릭스)
@@ -220,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1866031-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟥 씽: 크리스마스 댄스 배틀 (넷플릭스)
@@ -235,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1322532-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟥 Cek Khodam (넷플릭스)
@@ -247,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1692527-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟥 Kado untuk Ibu (넷플릭스)
@@ -259,7 +113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1745759-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟥 Life After You (넷플릭스)
@@ -271,7 +125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1641520-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟥 డీఎన్‌కే (넷플릭스)
@@ -283,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1226578-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟥 롱레그스 (넷플릭스)
@@ -300,7 +154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1625106-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟥 페르마프로스트 (넷플릭스)
@@ -314,20 +168,8 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:netflix-movie-1731866-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:🟥 Mistyczka (넷플릭스)
-DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1731
- 866?language=ko-KR
-URL:https://www.themoviedb.org/movie/1731866?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netflix-movie-1655020-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟥 ஜான் டோ (넷플릭스)
@@ -339,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1780021-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟥 또! 엉망진창 가족 여행 (넷플릭스)
@@ -354,7 +196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1515392-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟥 배드 데이 (넷플릭스)
@@ -369,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-947502-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟥 우리\, 파도처럼 (넷플릭스)
@@ -384,7 +226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1158642-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟥 장미셸 바스키아 (넷플릭스)
@@ -401,7 +243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1623160-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟥 타인의 이름으로 (넷플릭스)
@@ -419,7 +261,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1629043-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🟥 Phoenix Jones: The Rise and Fall of a Real Life Superhero (넷
@@ -431,8 +273,20 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:netflix-movie-1373956-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🟥 Die Ältern (넷플릭스)
+DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1373
+ 956?language=ko-KR
+URL:https://www.themoviedb.org/movie/1373956?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:netflix-movie-14926-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🟥 업타운 걸스 (넷플릭스)
@@ -457,7 +311,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1824267-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🟥 WWE Raw: John Cena Classic (넷플릭스)
@@ -469,7 +323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1397485-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🟥 걸스 라이크 걸스 (넷플릭스)
@@ -480,8 +334,20 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:netflix-movie-1073087-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🟥 Scrambled (넷플릭스)
+DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1073
+ 087?language=ko-KR
+URL:https://www.themoviedb.org/movie/1073087?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:netflix-movie-1620662-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🟥 더 챔프 (넷플릭스)
@@ -495,20 +361,8 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:netflix-movie-1760714-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🟥 Os Crentes (넷플릭스)
-DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1760
- 714?language=ko-KR
-URL:https://www.themoviedb.org/movie/1760714?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netflix-movie-1559982-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🟥 기브 미 섬 슈가 (넷플릭스)
@@ -524,8 +378,38 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:netflix-movie-1760714-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🟥 성스러운 모임 (넷플릭스)
+DESCRIPTION:원제: Os Crentes\n넷플릭스 · 영화\n\n집에서 소그
+ 룹 모임을 열기로 한 젊은 부부. 하지만 예상치 못한 손
+ 님들이 찾아오고 온갖 소동이 벌어진다. 스탠드업 코미
+ 디와 픽션을 결합한 작품.\n\nhttps://www.themoviedb.org/movie/176
+ 0714?language=ko-KR
+URL:https://www.themoviedb.org/movie/1760714?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netflix-movie-1417487-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🟥 완벽한 작전 2 (넷플릭스)
+DESCRIPTION:원제: चोर निकल के भागा २\n넷플
+ 릭스 · 영화\n\n궁지에 몰려 도망자가 된 도둑 네하는 원
+ 한을 품은 적들에게 협박당해\, 왕관을 훔치는 불가능한
+  크루즈 강도 작전을 떠맡는다.\n\nhttps://www.themoviedb.org/mo
+ vie/1417487?language=ko-KR
+URL:https://www.themoviedb.org/movie/1417487?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:netflix-movie-1831555-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🟥 치명적 관계: 파멜라 스마트 사건 (넷플릭스)
@@ -540,7 +424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1450470-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟥 Perumahan Laddaland (넷플릭스)
@@ -552,7 +436,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1589663-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟥 Yang Lain Boleh Hilang Asal Kau Jangan (넷플릭스)
@@ -563,20 +447,8 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:netflix-movie-1417487-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:🟥 चोर निकल के भागा २ (넷플릭스)
-DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1417
- 487?language=ko-KR
-URL:https://www.themoviedb.org/movie/1417487?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netflix-movie-1505644-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟥 ఈNఈ Repeat (넷플릭스)
@@ -588,7 +460,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1616908-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟥 애니마트 (넷플릭스)
@@ -606,7 +478,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1272405-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟥 쿵푸 (넷플릭스)
@@ -627,8 +499,21 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:netflix-movie-1852796-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🟥 Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story (넷플
+ 릭스)
+DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1852
+ 796?language=ko-KR
+URL:https://www.themoviedb.org/movie/1852796?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:netflix-movie-1384528-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟥 ஓ.ம்: ஆபரேஷன் மோல் (넷플릭스)
@@ -639,20 +524,8 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:netflix-movie-1322273-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🟥 ఆకాశం లో ఒక తార (넷플릭스)
-DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1322
- 273?language=ko-KR
-URL:https://www.themoviedb.org/movie/1322273?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netflix-movie-13499-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟥 나\, 너 그리고 우리 (넷플릭스)
@@ -668,7 +541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-940009-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟥 레이 건 (넷플릭스)
@@ -684,7 +557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-283566-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟥 신 에반게리온 극장판 :ll (넷플릭스)
@@ -705,7 +578,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-75629-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟥 에반게리온: Q (넷플릭스)
@@ -728,7 +601,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-15137-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟥 에반게리온: 서 (넷플릭스)
@@ -750,7 +623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-22843-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟥 에반게리온: 파 (넷플릭스)
@@ -771,8 +644,25 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:netflix-movie-1619544-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🟥 폭망 버스데이 투 유 (넷플릭스)
+DESCRIPTION:원제: Felicidades\n넷플릭스 · 영화\n\n한 남자가 
+ 아내를 위해 특별한 생일 파티를 열어 관계의 위기를 되
+ 돌리려 한다. 완벽한 저녁으로 시작된 시간은 영매의 등
+ 장으로 축제 분위기가 깨지고\, 순식간에 혼돈의 밤으로
+  변한다. 묘한 기운이 감도는 집 안에서 손님들은 각자
+ 의 깊은 비밀에 갇힌다.\n\nhttps://www.themoviedb.org/movie/161954
+ 4?language=ko-KR
+URL:https://www.themoviedb.org/movie/1619544?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:netflix-movie-1061474-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:🟥 슈퍼맨 (넷플릭스)
@@ -790,8 +680,29 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:netflix-movie-1827575-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🟥 말하지 못한 이야기: 자이언트의 반란 (넷플릭
+ 스)
+DESCRIPTION:원제: Untold: One Giant Upset\n넷플릭스 · 영화\n\n슈
+ 퍼볼 역사상 최대의 이변\, 그 비하인드 스토리를 만나
+ 본다. 제42회 슈퍼볼에서 무패 행진을 이어가던 뉴잉글
+ 랜드 패트리어츠. 그런데 모두의 예상을 깨고 뉴욕 자이
+ 언츠가 뉴잉글랜드 패트리어츠를 상대로 승리를 거둔다
+ . 일라이 매닝\, 마이클 스트레이핸\, 톰 브래디\, 톰 코
+ 플린 등 당시 경기를 직접 경험한 이들이 그날의 극적인
+  승부를 생생하게 들려준다. 역사에 길이 남을 특별한 
+ 시즌 이야기.\n\nhttps://www.themoviedb.org/movie/1827575?language=ko-
+ KR
+URL:https://www.themoviedb.org/movie/1827575?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:netflix-movie-1195506-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🟥 노보케인 (넷플릭스)
@@ -812,7 +723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1457866-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🟥 클리프 부스의 더 뻔뻔한 모험 (넷플릭스)
@@ -843,8 +754,21 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:netflix-movie-1497946-netflix@release-calendar
+DTSTAMP:20261219T002652Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🟥 ネルソンさん、あなたは人を殺しましたか？ (
+ 넷플릭스)
+DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1497
+ 946?language=ko-KR
+URL:https://www.themoviedb.org/movie/1497946?language=ko-KR
+CATEGORIES:넷플릭스
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:netflix-movie-1313587-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🟥 그로테스크 (넷플릭스)
@@ -869,7 +793,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1579433-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🟥 크로스 2 (넷플릭스)
@@ -884,7 +808,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-467244-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🟥 존 오브 인터레스트 (넷플릭스)
@@ -900,7 +824,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-969681-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🟥 스파이더맨: 브랜드 뉴 데이 (넷플릭스)
@@ -921,7 +845,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-982271-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🟥 북 클럽: 넥스트 챕터 (넷플릭스)
@@ -941,7 +865,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1716222-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🟥 Paket Santet (넷플릭스)
@@ -953,7 +877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1062722-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:🟥 프랑켄슈타인 (넷플릭스)
@@ -978,7 +902,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1532610-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:🟥 잉크 (넷플릭스)
@@ -990,7 +914,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-701244-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🟥 더 테이크 (넷플릭스)
@@ -1003,20 +927,8 @@ CATEGORIES:넷플릭스
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:netflix-movie-1514370-netflix@release-calendar
-DTSTAMP:20261218T003103Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:🟥 Just Picture It (넷플릭스)
-DESCRIPTION:넷플릭스 · 영화\n\nhttps://www.themoviedb.org/movie/1514
- 370?language=ko-KR
-URL:https://www.themoviedb.org/movie/1514370?language=ko-KR
-CATEGORIES:넷플릭스
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netflix-movie-1481160-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:🟥 Fight for '84 (넷플릭스)
@@ -1028,7 +940,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:netflix-movie-1147572-netflix@release-calendar
-DTSTAMP:20261218T003103Z
+DTSTAMP:20261219T002652Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:🟥 나니아: 마법사의 조카 (넷플릭스)
