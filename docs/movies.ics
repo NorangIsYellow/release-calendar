@@ -8,197 +8,8 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:movies-movie-1082424@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 내 인생을 망친 제인 오스틴
-DESCRIPTION:원제: Jane Austen a gâché ma vie\n극장 개봉 · 영화\n
- \n프랑스 파리의 ‘셰익스피어 앤 컴퍼니‘에서 일하며 
- 제인 오스틴 소설 같은 사랑을 꿈꾸는 작가 지망생 ‘아
- 가트‘ 문제는 연애도 소설도 끝까지 가본 적이 없다는 
- 것! 어느 날\, 미완성 원고로 영국의 ‘제인 오스틴 레지
- 던시‘에 초대되고 10년 지기 절친 ‘펠릭스’와 까칠한
-  영국 남자 ‘올리버’까지 얽히며 멈춰 있던 그녀의 마
- 음도 조금씩 움직이기 시작하는데…\n\nhttps://www.themoviedb
- .org/movie/1082424?language=ko-KR
-URL:https://www.themoviedb.org/movie/1082424?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-1455686@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 미션산타
-DESCRIPTION:원제: Mission Santa: Yoyo to the Rescue\n극장 개봉 · 영
- 화\n\n산타 할아버지의 훌륭한 조수가 되고 싶었던 꼬마 
- 선물 요정 ‘요요’! 그러나 이제\, ‘산타 작업장’을 
- 운영하는 것이 요정이 아닌 로봇들이라는 사실에 실망
- 하고 만다. 실망도 잠시\, 최선을 다해 크리스마스를 준
- 비하던 그 순간 비상 알람과 함께 모든 시스템이 정지하
- 고 마는데! 당장 산타를 이곳에 데려오지 않으면 모든 
- 선물을 엉망으로 만들겠다는 악당 해커 ‘스크루지’의
-  경고! 꼬마 요정 ‘요요’는 아기 루돌프 ‘비스킷’과
-  함께 사라진 산타 할아버지를 찾아 떠나게 되는데…\n\n
- https://www.themoviedb.org/movie/1455686?language=ko-KR
-URL:https://www.themoviedb.org/movie/1455686?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-144@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 베를린 천사의 시
-DESCRIPTION:원제: Der Himmel über Berlin\n극장 개봉 · 영화\n\n베
- 를린의 하늘을 떠도는 천사 다미엘. 그는 사람들의 생각
- 과 목소리를 듣고\, 수많은 삶의 곁에 머무른다. 어느 날
- \, 공중그네 위를 자유롭게 떠다니는 인간 마리온을 만
- 나 인간이 되길 꿈꾸기 시작한 다미엘. 영원한 시간보다
-  찬란한 단 한 번의 삶을 위해\, 천사는 마침내 날개를 
- 내려놓고 지상으로 내려온다.\n\nhttps://www.themoviedb.org/movi
- e/144?language=ko-KR
-URL:https://www.themoviedb.org/movie/144?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-348869@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 열정
-DESCRIPTION:원제: PASSION\n극장 개봉 · 영화\n\n오래된 친구들
- 이 모인 어느 저녁 식사 자리\, 도모야와 가호가 약혼을 
- 발표한다. 친구들은 두 사람을 축하해 주지만 한편으로
- 는 어색한 미소와 불편한 침묵이 자리에 감돈다. 이날 
- 이후 친구들은 과거에 있었던 일들과 서로 숨기고 있었
- 던 감정을 조금씩 끄집어낸다.\n\nhttps://www.themoviedb.org/mov
- ie/348869?language=ko-KR
-URL:https://www.themoviedb.org/movie/348869?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-1765072@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 유 캔 씨 에브리씽
-DESCRIPTION:원제: You Can See Everything\n극장 개봉 · 영화\n\n실
- 리콘밸리의 혁신적인 기업가에서 전 세계를 속인 희대
- 의 사기꾼으로 전락한 엘리자베스 홈즈가 교도소 입소
- 를 34일 앞두고 다큐멘터리 제작진을 집으로 초대하면서
-  시작된 3년간의 기록을 담은 다큐멘터리\n\nhttps://www.them
- oviedb.org/movie/1765072?language=ko-KR
-URL:https://www.themoviedb.org/movie/1765072?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-1653278@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 청어
-DESCRIPTION:극장 개봉 · 영화\n\n남들이 꺼리는 일을 대신 
- 해주며 사는 양아치 광수. 절름발이라는 이유로 세상이 
- 등을 돌리자\, 그는 먼저 세상을 버렸다. 그런 그에게 어
- 느 날\, 말 못 하는 여자 연정이 빨대 꽂힌 요구르트를 
- 건넨다. 아무것도 바라지 않는 그 친절에 단단하던 벽이
-  흔들리기 시작한다. 하지만 조직의 이권 다툼은 거세지
- 고\, 쓰고 버려지는 존재에 불과했던 광수는 선택의 기
- 로에 선다. 모른 척하면 그만인 일 그러나 끝내 발이 움
- 직인다. 목에 걸린 가시처럼\, 뱉지도 삼키지도 못한 채 
- 짓밟히는 것이 익숙했던 남자가 처음으로 지키고 싶은 
- 것이 생겼다.\n\nhttps://www.themoviedb.org/movie/1653278?language=ko-
- KR
-URL:https://www.themoviedb.org/movie/1653278?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-13398@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 크리스마스에 기적을 만날 확률
-DESCRIPTION:원제: 東京ゴッドファーザーズ\n극장 개봉 · 영
- 화\n\n까칠한 아저씨 긴과 여자를 꿈꾸는 남자 하나\, 십
- 대 가출 소녀 미유키는 하루하루 대충~살아가는 홈리스
- 들. 흰 눈이 내리는 화이트 크리스마스에도 언제나처럼 
- 쓰레기를 뒤지던 그들은 버려진 아기 ‘키요코’를 발
- 견하게 된다. 키요코가 하늘이 보내준 천사라 생각한 홈
- 리스 트리오는 아기천사에게 따뜻한 집을 찾아주겠다는
-  불타는 사명감으로 길을 나서는데...\n\nhttps://www.themovied
- b.org/movie/13398?language=ko-KR
-URL:https://www.themoviedb.org/movie/13398?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-1457866@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 클리프 부스의 더 뻔뻔한 모험
-DESCRIPTION:원제: THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH\n극장 개
- 봉 · 영화\n\n동화 같은 이야기는 이제 끝났다. 로스앤젤
- 레스는 더 이상 예전처럼 히피를 처치하는 스턴트맨을 
- 필요로 하지 않는다. 하지만 할리우드에는 언제나 문제
- 가 생기는 법. 그리고 그 문제들은 클리프처럼 독특하고
-  (때로는 법의 테두리를 넘나드는) 능력을 지닌 자만이 
- 해결할 수 있다. 생계를 위해 바텐더나 영사 기사로 일
- 하는 시간 외에\, 클리프 부스는 해결사로 활동하며 할
- 리우드의 거물들\, 때때로 그다지 떳떳하지 못한 이들을
-  위해 뒷수습에 나선다. 탤런트 에이전트 캐런 크로스비
- 에게서 전화를 받은 클리프는 호기심이 동한다. 캐런은 
- 직접 스턴트를 소화하는 것으로 유명한 TV 슈퍼스타 찰
- 리 피터스를 대신해 연락한 것. 찰리 주변 인물들을 만
- 나본 클리프는 더욱 구미가 당기고 호기심을 느낀다. 뭔
- 가 알고 있는 듯한 찰리의 아내 토니부터 프로 미식축구
-  챔피언에서 스크린 스타로 변신한 로더릭 '핫 로드' 해
- 리슨\, 도시 곳곳에서 소동을 일으키는 정체불명의 갱스
- 터 베르두스코 형제까지\, 흥미롭지 않을 수 없다. 이제 
- 한때 동화였던 이야기는 범죄극으로 변모한다. 폭력과 
- 야망\, 욕망을 한데 섞은 칵테일 같은 이야기. 오직 LA에
- 서만 맛볼 수 있는 일이다.\n\nhttps://www.themoviedb.org/movie/14
- 57866?language=ko-KR
-URL:https://www.themoviedb.org/movie/1457866?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movies-movie-11020@release-calendar
-DTSTAMP:20261223T012044Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 행잉록에서의 소풍: 디렉터스 컷
-DESCRIPTION:원제: Picnic at Hanging Rock\n극장 개봉 · 영화\n\n1900
- 년 밸런타인데이\, 엄격한 규율 아래 생활하는 호주의 
- 여학교 학생들이 교사들과 함께 행잉록으로 소풍을 떠
- 난다. 점심 무렵 시계들이 멈춘 가운데 미란다와 친구들
- 은 주변을 둘러보겠다며 기이한 바위가 솟은 언덕으로 
- 올라간다. 얼마 뒤 공포에 질린 에디스만 돌아오고\, 세 
- 학생과 교사 한 명은 해가 기울도록 모습을 드러내지 않
- 는다. 경찰이 수색에 나서지만 돌아온 소녀의 기억은 혼
- 란스럽고\, 마지막 모습을 본 청년 마이클 역시 그날의 
- 장면을 떨쳐 내지 못한다. 행방을 알 수 없는 친구를 기
- 다리는 학생들 사이에는 불안이 번지고\, 교장 애플야드
- 가 지켜 온 질서와 학교에 대한 신뢰도 흔들린다. 평범
- 한 소풍의 빈자리를 설명하려는 말들이 쌓일수록 바위
- 산이 감춘 시간은 더욱 낯설어진다.\n\nhttps://www.themoviedb.
- org/movie/11020?language=ko-KR
-URL:https://www.themoviedb.org/movie/11020?language=ko-KR
-CATEGORIES:극장 개봉
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movies-movie-1170608@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 듄: 파트 3
@@ -212,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1241052@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 마우스
@@ -228,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1552053@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 밤을 기다리는 사람들
@@ -250,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1003596@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 어벤져스: 둠스데이
@@ -267,8 +78,24 @@ CATEGORIES:극장 개봉
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-movie-1511292@release-calendar
+DTSTAMP:20261224T012448Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎬 지우러 가는 길
+DESCRIPTION:극장 개봉 · 영화\n\n담임선생님과 비밀 연애\, 
+ 그리고 임신. 잠적해버린 선생님을 되찾기 위해 여고생 
+ 윤지는 임신중단을 결심한다. 불법 낙태약을 구매하기 
+ 위해 윤지는 학교를 떠나고\, 경선은 모아둔 돈이 사라
+ 진 걸 알고 윤지의 뒤를 쫓는다.\n\nhttps://www.themoviedb.org/m
+ ovie/1511292?language=ko-KR
+URL:https://www.themoviedb.org/movie/1511292?language=ko-KR
+CATEGORIES:극장 개봉
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-movie-1437696@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 파더랜드
@@ -286,7 +113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-354759@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 해피 아워
@@ -304,7 +131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1300926@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🎬 앵그리버드 3: 버드 아일랜드를 지켜라!
@@ -327,8 +154,24 @@ CATEGORIES:극장 개봉
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-movie-1231035@release-calendar
+DTSTAMP:20261224T012448Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🎬 글로리아!
+DESCRIPTION:원제: Gloria!\n극장 개봉 · 영화\n\n이탈리아 베니
+ 스의 수녀원. 음악적 재능을 타고났지만\, 수녀원에서 
+ 허드렛일을 하는 테레사는 창고를 청소하다 신문물에 
+ 가까운 피아노를 발견한다. 테레사의 피아노 소리는 수
+ 녀원 성가대 소녀들의 귀에 흘러든다.\n\nhttps://www.themovie
+ db.org/movie/1231035?language=ko-KR
+URL:https://www.themoviedb.org/movie/1231035?language=ko-KR
+CATEGORIES:극장 개봉
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-movie-38884@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 랜드 앤 프리덤
@@ -347,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1561848@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 미스터리 택배
@@ -363,7 +206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1691865@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 신병 더 무비: 군병원에 귀신이 산다
@@ -380,7 +223,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1294380@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 실연당한 사람들을 위한 일곱 시 조찬모임
@@ -395,7 +238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-15916@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 천사의 알
@@ -413,7 +256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1316147@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 그랑프리 오브 유럽: 레이싱 대소동
@@ -437,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-791523@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 와일드우드
@@ -465,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1496928@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 우리는 외계인
@@ -485,7 +328,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1614413@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:🎬 피화
@@ -498,8 +341,26 @@ CATEGORIES:극장 개봉
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movies-movie-1592548@release-calendar
+DTSTAMP:20261224T012448Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🎬 걸즈 앤 판처 최종장 제5화
+DESCRIPTION:원제: ガールズ＆パンツァー 最終章 第5話\n극
+ 장 개봉 · 영화\n\n동계 무한궤도배 준결승전에서 벌어
+ 진 치열한 전투 끝에 오아라이 여학원이 승리하며 마침
+ 내 결승전에 진출한다. 결승전 상대는 ‘다즐링’이 이
+ 끄는 전통의 강호 세인트 글로리아나 여학원. 물러설 수
+  없는 저마다의 신념을 가슴에 품은 채 동계 무한궤도배
+  결승전이 지금 시작된다!\n\nhttps://www.themoviedb.org/movie/159
+ 2548?language=ko-KR
+URL:https://www.themoviedb.org/movie/1592548?language=ko-KR
+CATEGORIES:극장 개봉
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movies-movie-1603413@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 고딩형사
@@ -520,7 +381,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-67255@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 역분사 가족
@@ -539,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1421903@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 웨어울프
@@ -552,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1260649@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 쥬만지: 오픈 월드
@@ -564,7 +425,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1553200@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 청춘 돼지는 디어프렌드의 꿈을 꾸지 않는다
@@ -589,7 +450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1566920@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎬 극장판 약사의 혼잣말: 망비의 비보
@@ -611,7 +472,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1623376@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎬 블루 록
@@ -632,7 +493,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-621304@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎬 오리샤의 후예: 피와 뼈의 아이들
@@ -647,7 +508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1408207@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎬 제로 A.D.: 새로운 시대
@@ -668,7 +529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-878608@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 광야시대
@@ -689,7 +550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1492966@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 국제시장 2
@@ -704,7 +565,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1147572@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:🎬 나니아: 마법사의 조카
@@ -716,7 +577,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movies-movie-1297467@release-calendar
-DTSTAMP:20261223T012044Z
+DTSTAMP:20261224T012448Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 더 엑소시스트: 순교자들
